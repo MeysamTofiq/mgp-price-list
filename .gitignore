@@ -1,0 +1,14 @@
+# داده‌های واقعی (اکسل/PDF)
+*.xlsx
+*.xls
+*.pdf
+MGP-PriceList-Mobile Backup.xlsx
+
+# بیلد پایتون
+__pycache__/
+*.spec
+build/
+dist/
+
+# سیستم
+Thumbs.db
