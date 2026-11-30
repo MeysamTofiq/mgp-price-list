@@ -51,3 +51,13 @@ Python · PyQt5 · openpyxl
 pip install PyQt5 openpyxl
 python MGP-Inventory-App.py
 ```
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/mgp-price-list/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/mgp-price-list/releases/latest) — no Python installation required.
