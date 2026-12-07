@@ -1,5 +1,14 @@
 # MGP — لیست قیمت از اکسل خام (MGP Price List Builder)
 
+## تصاویر محیط برنامه | Screenshots
+
+رابط واقعی برنامه در دو حالت روشن و تیره؛ هیچ فایل موجودی یا قیمت واقعی بارگذاری نشده است.
+
+Actual application UI in light and dark modes, with no real inventory or price workbook loaded.
+
+![محیط روشن — Light interface](docs/screenshots/main.png)
+![محیط تیره — Dark interface](docs/screenshots/dark.png)
+
 ## معرفی (فارسی)
 
 **MGP** یک برنامه دسکتاپ ویندوزی است که از روی فایل **اکسل خام**، **لیست قیمت حرفه‌ای** تولید می‌کند. کافیست فایل اکسل خود را بدهید تا برنامه داده‌ها را بخواند، نگاشت کند و خروجی PDF/اکسل مرتب و قابل ارائه بسازد.
